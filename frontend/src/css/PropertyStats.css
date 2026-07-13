@@ -1,0 +1,99 @@
+/* ================= PROPERTY STATS ================= */
+
+.stats-section {
+    max-width: var(--content-max-width);
+    margin: var(--space-12) auto;
+    padding: 0 var(--space-3);
+}
+
+.stats-header {
+    margin-bottom: var(--space-6);
+}
+
+.stats-badge {
+    display: inline-block;
+    padding: 8px 18px;
+    background: var(--color-accent-100);
+    color: var(--color-accent-600);
+    border-radius: 999px;
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    margin-bottom: var(--space-2);
+}
+
+.stats-header h2 {
+    font-size: 40px;
+    margin-bottom: var(--space-2);
+}
+
+.stats-header p {
+    max-width: 620px;
+    font-family: var(--font-sans);
+    font-size: 16px;
+    color: var(--color-ink-400);
+    line-height: 1.7;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+}
+
+.stat-card {
+    background: var(--color-surface-0);
+    border-radius: var(--radius-md);
+    padding: var(--space-4) var(--space-3);
+    text-align: center;
+    border-top: 2px solid var(--color-brand-600);
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow .2s ease;
+}
+
+.stat-card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.stat-card h3 {
+    font-size: 42px;
+    font-weight: 500;
+    color: var(--color-ink-900);
+    margin-bottom: var(--space-1);
+}
+
+.stat-card h4 {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--color-ink-900);
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    font-family: var(--font-sans);
+    color: var(--color-ink-400);
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1100px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .stats-section {
+        padding: 0 20px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}

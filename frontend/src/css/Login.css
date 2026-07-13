@@ -1,0 +1,229 @@
+/* =========================================================
+   LOGIN PAGE — SPLIT SCREEN
+========================================================= */
+
+.login-page {
+    min-height: calc(100vh - 90px);
+    display: flex;
+}
+
+/* =========================================================
+   LEFT — PHOTO PANEL
+========================================================= */
+
+.login-photo-panel {
+    display: none;
+}
+
+@media (min-width: 900px) {
+    .login-photo-panel {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        width: 50%;
+        min-height: calc(100vh - 90px);
+        padding: 40px;
+        background: url("https://images.unsplash.com/photo-1546412414-e1885259563a?q=80&w=1200&auto=format&fit=crop");
+        background-size: cover;
+        background-position: center;
+        position: relative;
+    }
+
+    .login-photo-panel::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to top, rgba(15, 20, 25, .65), transparent 55%);
+    }
+
+    .login-photo-caption {
+        position: relative;
+        z-index: 1;
+        color: white;
+    }
+
+    .login-photo-caption h2 {
+        color: white;
+        font-size: 28px;
+        margin-bottom: 6px;
+    }
+
+    .login-photo-caption p {
+        font-family: var(--font-sans);
+        font-size: 14px;
+        color: rgba(255, 255, 255, .82);
+    }
+}
+
+/* =========================================================
+   RIGHT — FORM PANEL
+========================================================= */
+
+.login-form-panel {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: var(--color-surface-0);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-card h1 {
+    font-size: 30px;
+    margin-bottom: 6px;
+}
+
+.login-subtitle {
+    font-family: var(--font-sans);
+    color: var(--color-ink-400);
+    margin-bottom: 28px;
+    font-size: 14px;
+}
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* =========================================================
+   FIELDS
+========================================================= */
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-field label {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-ink-700);
+}
+
+.login-card input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid var(--color-ink-200);
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    color: var(--color-ink-900);
+    box-sizing: border-box;
+    font-family: inherit;
+    transition: border-color .15s ease;
+}
+
+.login-card input:focus {
+    outline: none;
+    border-color: var(--color-brand-500);
+}
+
+.password-field {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-field input {
+    flex: 1;
+    padding-right: 40px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--color-ink-400);
+    display: flex;
+    align-items: center;
+    padding: 0;
+}
+
+/* =========================================================
+   REMEMBER / FORGOT ROW
+========================================================= */
+
+.login-options-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-sans);
+    font-size: 13px;
+    margin-top: -4px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--color-ink-700);
+}
+
+.remember-me input {
+    width: auto;
+    margin: 0;
+}
+
+.forgot-link {
+    color: var(--color-brand-600);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+/* =========================================================
+   SUBMIT BUTTON
+========================================================= */
+
+.login-btn {
+    width: 100%;
+    padding: 13px;
+    background: var(--color-brand-600);
+    color: white;
+    border: none;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .15s ease;
+    margin-top: 4px;
+}
+
+.login-btn:hover {
+    background: var(--color-brand-900);
+}
+
+/* =========================================================
+   REGISTER LINK
+========================================================= */
+
+.register-link {
+    text-align: center;
+    margin-top: 20px;
+    font-family: var(--font-sans);
+    color: var(--color-ink-400);
+    font-size: 14px;
+}
+
+.register-link a {
+    color: var(--color-brand-600);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}

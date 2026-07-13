@@ -1,0 +1,159 @@
+/* ==========================================================================
+   PrimeEstate — Global Design Tokens & Base Styles
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* ---- Typography ---- */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Inter", -apple-system, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+  /* ---- Color: Neutrals (do most of the work) ---- */
+  --color-ink-900: #0F1419;
+  --color-ink-700: #3A4149;
+  --color-ink-400: #6B7280;
+  --color-ink-200: #E5E7EB;
+  --color-ink-100: #F1F2F4;
+  --color-surface-0: #FFFFFF;
+  --color-surface-50: #F7F7F5;
+
+  /* ---- Color: Brand (navy, used deliberately) ---- */
+  --color-brand-900: #14213D;
+  --color-brand-600: #1E3A5F;
+  --color-brand-500: #2C5282;
+  --color-brand-100: #EAF0F6;
+
+  /* ---- Color: Accent (bronze/gold — luxury cues only) ---- */
+  --color-accent-600: #A6813E;
+  --color-accent-100: #F5EEDD;
+
+  /* ---- Color: Status (desaturated) ---- */
+  --color-success-600: #2F7D5C;
+  --color-success-100: #E6F1EC;
+  --color-danger-600: #B3261E;
+  --color-danger-100: #FBEAE9;
+
+  /* ---- Spacing scale (8px base) ---- */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-12: 96px;
+
+  /* ---- Radius ---- */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  /* ---- Shadow (subtle, editorial — never heavy) ---- */
+  --shadow-sm: 0 1px 3px rgba(15, 20, 25, 0.06);
+  --shadow-md: 0 4px 16px rgba(15, 20, 25, 0.08);
+  --shadow-lg: 0 12px 32px rgba(15, 20, 25, 0.12);
+
+  /* ---- Layout ---- */
+  --content-max-width: 1280px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding-top: 90px;
+  background: var(--color-surface-50);
+  color: var(--color-ink-700);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--color-ink-900);
+  line-height: 1.15;
+}
+
+h1 { font-size: 56px; }
+h2 { font-size: 36px; }
+h3 { font-size: 24px; }
+h4 { font-size: 18px; }
+
+@media (max-width: 768px) {
+  h1 { font-size: 36px; }
+  h2 { font-size: 28px; }
+}
+
+p {
+  color: var(--color-ink-700);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-3);
+}
+
+.section {
+  padding: var(--space-12) 0;
+}
+
+.btn-primary {
+  background: var(--color-brand-600);
+  color: var(--color-surface-0);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 15px;
+  padding: 14px 28px;
+  border-radius: var(--radius-sm);
+  transition: background 0.15s ease;
+}
+.btn-primary:hover {
+  background: var(--color-brand-900);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--color-brand-600);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 15px;
+  padding: 13px 27px;
+  border: 1.5px solid var(--color-brand-600);
+  border-radius: var(--radius-sm);
+  transition: background 0.15s ease;
+}
+.btn-secondary:hover {
+  background: var(--color-brand-100);
+}
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: var(--color-brand-600);
+  color: #ffffff;
+}

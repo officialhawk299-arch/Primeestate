@@ -1,0 +1,100 @@
+/* =========================================================
+   SEARCH BAR
+========================================================= */
+
+.search-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    background: var(--color-surface-0);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    box-shadow: var(--shadow-lg);
+}
+
+.search-field {
+    flex: 1;
+    min-width: 150px;
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--color-ink-200);
+    border-radius: var(--radius-sm);
+    padding: 0 12px;
+    background: var(--color-surface-0);
+    height: 44px;
+}
+
+.search-field-location {
+    min-width: 200px;
+}
+
+.search-field-icon {
+    color: var(--color-ink-400);
+    margin-right: 8px;
+    flex-shrink: 0;
+}
+
+.search-field input,
+.search-field select {
+    border: none;
+    outline: none;
+    width: 100%;
+    height: 100%;
+    font-size: 14px;
+    color: var(--color-ink-900);
+    background: transparent;
+    font-family: inherit;
+}
+
+.search-field select {
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%236b7280' stroke-width='1.5' fill='none' fill-rule='evenodd'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0 center;
+    padding-right: 16px;
+}
+
+.search-field input::placeholder {
+    color: var(--color-ink-400);
+}
+
+.search-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: var(--color-brand-600);
+    color: #ffffff;
+    border: none;
+    border-radius: var(--radius-sm);
+    padding: 0 22px;
+    height: 44px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background .2s ease;
+}
+
+.search-btn:hover {
+    background: var(--color-brand-900);
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+    .search-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-field,
+    .search-btn {
+        width: 100%;
+    }
+}

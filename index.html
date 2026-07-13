@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Horizon Estate — Find a place you will call home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#" class="logo">HORIZON<br>ESTATE</a>
+    <nav class="main-nav">
+      <a href="#properties" class="nav-link has-caret">Properties <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>
+      <a href="#" class="nav-link">Mortgage <span class="tag-new">New</span></a>
+      <a href="#" class="nav-link">Company</a>
+      <a href="#" class="nav-link has-caret">Careers <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></a>
+      <a href="#" class="nav-link">Blog</a>
+    </nav>
+    <button class="btn btn-outline btn-icon">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Post a property
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container hero-top">
+    <h1 class="hero-title">Find a place you<br>will call home</h1>
+    <p class="hero-copy">With us you will find not just accommodation,<br>but a place where your new life begins, full of<br>cosiness and possibilities.</p>
+  </div>
+  <div class="hero-cta container">
+    <button class="btn btn-dark">Book a call</button>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=80" alt="Modern black villa">
+  </div>
+</section>
+
+<!-- ============ PROPERTIES / SEARCH ============ -->
+<section class="section properties-section" id="properties">
+  <div class="container">
+    <div class="section-head">
+      <h2>We help you find the<br>home that will be yours</h2>
+      <p class="section-note">Our projects are about harmony, style and<br>care that everyone lives in what is really<br>important to them.</p>
+    </div>
+
+    <div class="search-panel">
+      <div class="tabs">
+        <button class="tab active" data-tab="buy">Buy</button>
+        <button class="tab" data-tab="rent">Rent</button>
+        <button class="tab" data-tab="new">New developments</button>
+        <button class="tab" data-tab="commercial">Commercial properties</button>
+      </div>
+      <div class="filters">
+        <div class="filter-select">
+          <span>All countries</span>
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="filter-select">
+          <span>New property</span>
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="filter-select">
+          <span>$280,000–$500,000</span>
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </div>
+        <div class="filter-select">
+          <span>All sizes (m²)</span>
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+      <div class="filters-actions">
+        <button class="link-btn"><span class="plus">+</span> More options</button>
+        <div class="filters-actions-right">
+          <button class="link-btn muted">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2m3 0v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6h14z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Clear filters
+          </button>
+          <button class="btn btn-dark btn-small">Show properties</button>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="subheading">New properties</h3>
+    <div class="property-grid" id="property-grid-1">
+      <!-- injected by JS -->
+    </div>
+    <div class="property-grid" id="property-grid-2">
+      <!-- injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section how-section">
+  <div class="container">
+    <div class="section-head">
+      <h2>See what we offer<br>and how it works</h2>
+      <p class="section-note">Virtual tours, curated listings, and expert<br>guidance — everything you need to explore and<br>buy with confidence.</p>
+    </div>
+
+    <div class="how-panel">
+      <div class="how-copy">
+        <div class="how-copy-top">
+          <h3 id="how-title">Property<br>selection</h3>
+          <p id="how-desc">Agent provides a tailored list of verified listings. Includes photos, 3D tours, and offline/online viewings.</p>
+          <button class="btn btn-outline">Get consultation</button>
+        </div>
+        <ul class="how-steps" id="how-steps">
+          <li data-step="0">Request &amp; requirements</li>
+          <li data-step="1" class="active">Property selection</li>
+          <li data-step="2">Legal support</li>
+          <li data-step="3">Key transfer</li>
+        </ul>
+      </div>
+      <div class="how-image-wrap">
+        <img id="how-image" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1600&q=80" alt="Property">
+        <div class="floor-plan">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80" alt="Floor plan">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERT AGENTS ============ -->
+<section class="section agents-section">
+  <div class="container">
+    <div class="agents-head">
+      <h3 class="subheading">Expert agents</h3>
+      <div class="carousel-arrows">
+        <button class="arrow-btn" id="agents-prev">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="arrow-btn" id="agents-next">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="agents-grid" id="agents-grid">
+      <!-- injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ INVESTMENTS ============ -->
+<section class="section invest-section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Reliable facilities<br>for stable investments</h2>
+      <p class="section-note">Our assets are not just square meters, it's an<br>opportunity for your capital to work for you.<br><br>We carefully select the best investment offers<br>for our clients.</p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-label">Total return</span>
+        <span class="stat-value">19%</span>
+        <div class="bars" data-values="60,72,58,64,80,66,84,70,58"></div>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Cumulative net cashflow</span>
+        <span class="stat-value">$820,000</span>
+        <div class="bars" data-values="30,34,32,42,46,50,54,66,86"></div>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Average IRR</span>
+        <span class="stat-value">14%</span>
+        <div class="bars" data-values="24,80,46,40,84,66,44,52,56"></div>
+      </div>
+    </div>
+
+    <h3 class="subheading">Offers for investment</h3>
+    <div class="invest-list" id="invest-list">
+      <!-- injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ============ SMART SELECTION CTA ============ -->
+<section class="section">
+  <div class="container">
+    <div class="cta-panel">
+      <div class="cta-copy">
+        <h2>Smart selection<br>of premium real estate</h2>
+        <p>We offer a selection of premium real estate — from modern villas to historical residences — each chosen for its architectural integrity, location, and long-term value.</p>
+        <div class="cta-buttons">
+          <button class="btn btn-dark">Explore properties</button>
+          <button class="btn btn-outline">Get consultation</button>
+        </div>
+      </div>
+      <div class="cta-images">
+        <img class="cta-img-back" src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=900&q=80" alt="Villa exterior">
+        <img class="cta-img-front" src="https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=900&q=80" alt="Couple with new house keys">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <h2>We help you discover and own the<br>world's finest real estate</h2>
+      <div class="trustpilot">
+        <div class="trustpilot-brand">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#00b67a"><path d="M12 2l2.9 6.9L22 9.6l-5.5 4.8L18 22l-6-4.2L6 22l1.5-7.6L2 9.6l7.1-.7L12 2z"/></svg>
+          <span>Trustpilot</span>
+        </div>
+        <div class="trustpilot-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          <span class="reviews-count">1280 reviews</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-cols">
+      <div class="footer-col">
+        <div class="logo footer-logo">HORIZON<br>ESTATE</div>
+      </div>
+      <div class="footer-col">
+        <a href="mailto:sales@horizone.com">sales@horizone.com</a>
+        <a href="tel:+33612345678">+33 612 34 56 78</a>
+      </div>
+      <div class="footer-col">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">X.com</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2025 Horizon Estate. All rights reserved.</span>
+      <a href="#">Privacy policy</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

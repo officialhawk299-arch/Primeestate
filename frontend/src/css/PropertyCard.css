@@ -1,0 +1,267 @@
+/* =========================================================
+   PROPERTY CARD
+========================================================= */
+.property-card {
+    display: block;
+    background: var(--color-surface-0);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    border: 1px solid var(--color-ink-200);
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow .2s ease;
+}
+.property-card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+/* =========================================================
+   IMAGE
+========================================================= */
+.card-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* =========================================================
+   BADGE
+========================================================= */
+.property-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--color-success-600);
+    color: #ffffff;
+    padding: 5px 11px;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .2px;
+}
+
+/* =========================================================
+   FAVORITE BUTTON
+========================================================= */
+.favorite-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 32px;
+    height: 32px;
+    border: none;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    z-index: 10;
+    transition: transform .15s ease, background .15s ease;
+}
+.favorite-button:hover {
+    transform: scale(1.06);
+    background: #ffffff;
+}
+
+/* =========================================================
+   TIME BADGE
+========================================================= */
+.property-time {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    padding: 4px 10px;
+    border-radius: var(--radius-sm);
+    background: rgba(15, 20, 25, .72);
+    color: #ffffff;
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* =========================================================
+   CONTENT
+========================================================= */
+.card-content {
+    padding: 16px 18px 18px;
+}
+
+/* =========================================================
+   PRICE
+========================================================= */
+.property-price {
+    font-family: var(--font-display);
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--color-ink-900);
+    margin-bottom: 10px;
+    line-height: 1;
+}
+
+/* =========================================================
+   FEATURES (bed / bath / sqft / year)
+========================================================= */
+.property-features {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 10px;
+}
+
+.property-features span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: var(--font-sans);
+    font-size: 13.5px;
+    color: var(--color-ink-700);
+}
+
+.property-features svg {
+    color: var(--color-ink-400);
+    flex-shrink: 0;
+}
+
+/* =========================================================
+   ADDRESS
+========================================================= */
+.property-address {
+    color: var(--color-ink-400);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    margin: 0 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.property-address svg {
+    flex-shrink: 0;
+    color: var(--color-ink-400);
+}
+
+/* =========================================================
+   TITLE / DESCRIPTION
+========================================================= */
+.property-title {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--color-ink-900);
+    margin-bottom: 6px;
+}
+
+.property-description {
+    font-family: var(--font-sans);
+    font-size: 13.5px;
+    color: var(--color-ink-400);
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+/* =========================================================
+   FOOTER (agent + type)
+========================================================= */
+.property-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 14px;
+    border-top: 1px solid var(--color-ink-100);
+    margin-bottom: 14px;
+}
+
+.property-agent {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.agent-label {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    color: var(--color-ink-400);
+    text-transform: uppercase;
+    letter-spacing: .4px;
+}
+
+.agent-name {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-ink-700);
+}
+
+.property-type {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-brand-600);
+    background: var(--color-brand-100);
+    padding: 5px 12px;
+    border-radius: 999px;
+}
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+.property-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.details-button {
+    font-family: var(--font-sans);
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--color-brand-600);
+    text-decoration: none;
+}
+
+.details-button:hover {
+    color: var(--color-brand-900);
+}
+
+.contact-button {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-ink-700);
+    background: var(--color-ink-100);
+    border: none;
+    padding: 8px 16px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: background .15s ease;
+}
+
+.contact-button:hover {
+    background: var(--color-ink-200);
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+@media (max-width: 768px) {
+    .card-content {
+        padding: 14px;
+    }
+    .property-price {
+        font-size: 20px;
+    }
+    .property-features {
+        gap: 10px;
+    }
+}
