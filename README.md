@@ -1,3 +1,4 @@
+<img width="1438" height="803" alt="Screenshot 2026-07-13 at 14 42 27" src="https://github.com/user-attachments/assets/857b41bc-7888-429b-9c8c-2c5907adf1c9" />
 # PrimeEstate
 
 A full-stack real estate web application for browsing, listing, and managing property listings.
